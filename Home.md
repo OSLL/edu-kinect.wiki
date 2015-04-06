@@ -5,6 +5,7 @@
 2. https://github.com/OpenKinect/libfreenect/blob/master/examples/hiview.c
 3. http://openkinect.org/wiki/Protocol_Documentation#Cameras
 
+## Plans:
 0) Windows/Ubuntu
 libfreenect -> http://habrahabr.ru/post/123588/
 
