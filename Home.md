@@ -4,6 +4,7 @@
 1. http://zarvox.org/kinect/docs/libfreenect_8h.html#a9e3804b8320ea44d6814c1b6bd478b2a
 2. https://github.com/OpenKinect/libfreenect/blob/master/examples/hiview.c
 3. http://openkinect.org/wiki/Protocol_Documentation#Cameras
+2. http://habrahabr.ru/post/55665/
 
 ## Plans:
 0) Windows/Ubuntu
