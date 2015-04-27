@@ -1,10 +1,11 @@
 # Welcome to the edu-kinect wiki!
 
 ## Links: 
-1. http://zarvox.org/kinect/docs/libfreenect_8h.html#a9e3804b8320ea44d6814c1b6bd478b2a
-2. https://github.com/OpenKinect/libfreenect/blob/master/examples/hiview.c
-3. http://openkinect.org/wiki/Protocol_Documentation#Cameras
+1. http://zarvox.org/kinect/docs/libfreenect_8h.html#a9e3804b8320ea44d6814c1b6bd478b2a (discription of all classes, functions and constants)
+2. https://github.com/OpenKinect/libfreenect/blob/master/examples/hiview.c (example)
+3. http://openkinect.org/wiki/Protocol_Documentation#Cameras (openkinect-wiki)
 2. http://habrahabr.ru/post/55665/
+5. http://blog.jozilla.net/2012/03/29/getting-up-and-running-with-the-kinect-in-ubuntu-12-04/ (how to test kinect camera)
 
 ## Plans:
 0) Windows/Ubuntu
