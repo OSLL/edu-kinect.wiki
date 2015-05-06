@@ -6,7 +6,7 @@
 3. http://openkinect.org/wiki/Protocol_Documentation#Cameras (openkinect-wiki)
 2. http://habrahabr.ru/post/55665/
 5. http://blog.jozilla.net/2012/03/29/getting-up-and-running-with-the-kinect-in-ubuntu-12-04/ (how to test kinect camera)
-6. https://groups.google.com/forum/#!topic/openkinect/qdCWdXGxIog (change permission for kinect devices)
+6. https://groups.google.com/forum/#!topic/openkinect/qdCWdXGxIog <-- https://github.com/code-iai/iai_kinect2/blob/master/README.md (change permission for kinect devices)
 
 ## Plans:
 0) Windows/Ubuntu
